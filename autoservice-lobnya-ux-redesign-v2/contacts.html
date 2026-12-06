@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Контакты автосервиса в Лобне</title><meta name="description" content="Адрес, телефон, режим работы и способы связи с автосервисом в Лобне."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Condensed:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/styles.css"><script defer src="js/app.js"></script></head>
+<body data-page="contacts"><div id="site-header"></div>
+<main>
+  <section class="page-hero"><div class="container"><div class="breadcrumbs"><a href="index.html">Главная</a> / Контакты</div><div class="page-head"><span class="eyebrow">Перед визитом</span><h1>Контакты</h1><p>Адрес, телефон и часы работы появятся здесь после заполнения контактных данных владельцем сайта.</p></div></div></section>
+  <section class="section"><div class="container"><div class="contact-grid"><div class="contact-card"><div id="contacts-full" class="contact-list"></div><div id="route-button" style="margin-top:22px"></div></div><div id="contacts-map" class="map-frame"></div></div></div></section>
+  <section class="section section-light"><div class="container"><div class="contact-band"><div><span class="section-kicker">Оставить заявку</span><h2>Напишите нам</h2><p>Оставьте телефон и коротко опишите вопрос. Мы увидим заявку в панели управления.</p></div>
+    <form class="lead-form" id="lead-form">
+      <label class="form-field"><span>Имя *</span><input class="field" name="name" placeholder="Как к вам обращаться" autocomplete="name" required></label>
+      <label class="form-field"><span>Телефон *</span><input class="field" name="phone" type="tel" placeholder="+7 ..." autocomplete="tel" required></label>
+      <label class="form-field"><span>Автомобиль</span><input class="field" name="car" placeholder="Марка, модель, год"></label>
+      <label class="form-field"><span>Что требуется</span><select class="field" name="service"><option value="">Выберите направление</option></select></label>
+      <label class="form-field full"><span>Удобное время</span><input class="field" name="datetime" placeholder="Когда удобнее связаться"></label>
+      <label class="form-field full"><span>Комментарий</span><textarea class="field" name="comment" placeholder="Опишите вопрос"></textarea></label>
+      <button class="btn btn-primary full" type="submit">Отправить заявку <span aria-hidden="true">↗</span></button>
+      <label class="form-note full"><input type="checkbox" name="consent" value="yes" required><span>Согласен(на) на обработку персональных данных для ответа на заявку. <a href="privacy.html">Политика конфиденциальности</a>.</span></label>
+      <div class="form-status" role="status" aria-live="polite"></div>
+    </form>
+  </div></div></section>
+</main><div id="site-footer"></div></body></html>

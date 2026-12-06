@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202529">
+  <title>Автосервис в Лобне — диагностика, ремонт и ТО</title>
+  <meta name="description" content="Диагностика, ремонт и техническое обслуживание автомобилей в Лобне. Каталог услуг и запись на обслуживание.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Condensed:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRepair","name":"Автосервис","areaServed":{"@type":"City","name":"Лобня","containedInPlace":{"@type":"AdministrativeArea","name":"Московская область"}},"description":"Диагностика, ремонт и техническое обслуживание автомобилей в Лобне."}</script>
+  <script defer src="js/app.js"></script>
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+  <main>
+    <section class="hero hero-v2">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-kicker"><span class="status-dot"></span> Автосервис в Лобне · Московская область</div>
+          <h1>Ремонт автомобилей <em>в Лобне</em></h1>
+          <p>Диагностика, техническое обслуживание и ремонт основных узлов. Выберите нужную услугу или просто опишите, что изменилось в работе автомобиля.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#appointment">Записаться в сервис <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline" href="services.html">Все услуги</a>
+          </div>
+          <div class="hero-footnote"><span class="hero-footnote-mark">i</span><span>Не обязательно знать название неисправности — достаточно описать симптомы.</span></div>
+        </div>
+        <div class="hero-visual hero-visual-v2">
+          <img src="https://images.pexels.com/photos/12185933/pexels-photo-12185933.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Автомобиль на подъёмнике в автосервисе" fetchpriority="high">
+          <div class="hero-image-label"><span>01</span><span>Автомобиль на подъёмнике</span></div>
+          <div class="hero-image-chip"><b>Диагностика</b><span>→</span></div>
+        </div>
+      </div>
+      <div class="container hero-shortcuts-wrap">
+        <div class="hero-shortcuts">
+          <a href="service.html?slug=diagnostika"><span class="shortcut-icon">01</span><span><b>Диагностика</b><small>Ошибки и симптомы</small></span><i>↗</i></a>
+          <a href="service.html?slug=suspension"><span class="shortcut-icon">02</span><span><b>Подвеска</b><small>Стуки и вибрации</small></span><i>↗</i></a>
+          <a href="service.html?slug=brakes"><span class="shortcut-icon">03</span><span><b>Тормоза</b><small>Диски и колодки</small></span><i>↗</i></a>
+          <a href="service.html?slug=maintenance"><span class="shortcut-icon">04</span><span><b>Техобслуживание</b><small>ТО по пробегу</small></span><i>↗</i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services-section">
+      <div class="container">
+        <div class="section-head section-head-v2">
+          <div><span class="section-kicker">Чем можем помочь</span><h2>Услуги автосервиса</h2></div>
+          <div class="section-head-aside"><p>Выберите направление или расскажите о симптомах — подскажем, с чего начать.</p><a class="text-link" href="services.html">Весь каталог <span>→</span></a></div>
+        </div>
+        <div id="home-services" class="service-grid service-grid-v2"></div>
+      </div>
+    </section>
+
+    <section class="section symptoms-section">
+      <div class="container symptoms-layout">
+        <div class="symptoms-intro">
+          <span class="section-kicker">Не знаете, что сломалось?</span>
+          <h2>Начните с того, что заметили</h2>
+          <p>Для первого обращения не нужен технический диагноз. Опишите поведение автомобиля — это поможет правильно сформулировать задачу.</p>
+          <a class="text-link text-link-light" href="#appointment">Описать проблему <span>→</span></a>
+        </div>
+        <div class="symptoms-list">
+          <a href="#appointment" data-select-service="Ремонт подвески и ходовой части"><span class="symptom-number">01</span><span><b>Стук на неровностях</b><small>Проверка подвески и ходовой части</small></span><i>↗</i></a>
+          <a href="#appointment" data-select-service="Компьютерная диагностика"><span class="symptom-number">02</span><span><b>Загорелся Check Engine</b><small>Считывание ошибок и дальнейшая проверка</small></span><i>↗</i></a>
+          <a href="#appointment" data-select-service="Ремонт тормозной системы"><span class="symptom-number">03</span><span><b>Вибрация при торможении</b><small>Осмотр дисков, колодок и механизмов</small></span><i>↗</i></a>
+          <a href="#appointment" data-select-service="Ремонт электрики"><span class="symptom-number">04</span><span><b>Автомобиль не запускается</b><small>Проверка питания и электрооборудования</small></span><i>↗</i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section workshop-section">
+      <div class="container">
+        <div class="section-head section-head-v2">
+          <div><span class="section-kicker">Фотографии для оформления</span><h2>Автомобили в сервисе</h2></div>
+          <p class="section-head-note">Фотографии из открытых фотобанков для оформления сайта. Это не снимки работ именно этой мастерской.</p>
+        </div>
+        <div class="photo-mosaic">
+          <figure class="photo-mosaic-main"><img src="https://images.pexels.com/photos/15489247/pexels-photo-15489247/free-photo-of-mechanics-at-a-car-garage.jpeg?auto=compress&cs=tinysrgb&w=1500" alt="Механики работают с автомобилями в ремонтной зоне" loading="lazy"><figcaption>Работа в ремонтной зоне</figcaption></figure>
+          <figure><img src="https://images.pexels.com/photos/8985455/pexels-photo-8985455.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Механик проверяет двигатель автомобиля" loading="lazy"><figcaption>Проверка двигателя</figcaption></figure>
+          <figure><img src="https://images.pexels.com/photos/8986032/pexels-photo-8986032.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Автомобиль Subaru на подъёмнике" loading="lazy"><figcaption>Осмотр автомобиля на подъёмнике</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process-section">
+      <div class="container">
+        <div class="section-head section-head-v2">
+          <div><span class="section-kicker">Порядок обращения</span><h2>Как проходит ремонт</h2></div>
+          <p class="section-head-note">Понятная последовательность помогает избежать лишних работ и недоговорённостей.</p>
+        </div>
+        <div class="process-grid process-grid-v2">
+          <article class="process-card"><span>01</span><div><h3>Заявка</h3><p>Вы рассказываете о машине и проблеме — по телефону или через форму.</p></div></article>
+          <article class="process-card"><span>02</span><div><h3>Проверка</h3><p>Уточняется причина неисправности и перечень того, что действительно требует внимания.</p></div></article>
+          <article class="process-card"><span>03</span><div><h3>Согласование</h3><p>Объём и стоимость работ обсуждаются до того, как приступать к ремонту.</p></div></article>
+          <article class="process-card"><span>04</span><div><h3>Ремонт и выдача</h3><p>После выполнения работ можно обсудить результат и дальнейшее обслуживание.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section prices-section" id="home-prices-section">
+      <div class="container prices-layout-v2">
+        <div class="prices-title"><span class="section-kicker">Стоимость работ</span><h2>Прайс автосервиса</h2><p>Здесь будут опубликованы цены, подтверждённые мастерской. Если стоимость зависит от модели автомобиля или состояния узла, это будет указано отдельно.</p><a class="btn btn-outline" href="prices.html">Посмотреть прайс <span>→</span></a></div>
+        <div class="prices-content"><div id="home-prices" class="price-list price-list-v2"></div><div class="price-footnote"><span>!</span><p>Нет нужной позиции в прайсе? Оставьте марку и модель автомобиля — уточним, какие данные нужны для расчёта.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="home-about-section">
+      <div class="container about-layout-v2">
+        <div class="about-image-v2"><img src="https://images.pexels.com/photos/8985917/pexels-photo-8985917.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Механик проверяет подкапотное пространство автомобиля" loading="lazy"><span>Фото: Artem Podrez / Pexels</span></div>
+        <div class="about-copy-v2">
+          <span class="section-kicker">Полезно знать</span>
+          <h2>Не нужно разбираться в устройстве автомобиля, чтобы обратиться</h2>
+          <p id="about-short"></p>
+          <ul><li>Опишите, когда появляется проблема.</li><li>Укажите марку, модель и год выпуска.</li><li>Сообщите, загорались ли индикаторы на панели.</li><li>Вспомните, что недавно меняли или ремонтировали.</li></ul>
+          <a class="text-link" href="about.html">О мастерской <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section">
+      <div class="container faq-layout">
+        <div><span class="section-kicker">Частые вопросы</span><h2>Перед записью</h2><p>Коротко о том, что обычно важно знать перед обращением в автосервис.</p></div>
+        <div class="faq-list">
+          <details><summary>Можно записаться, если я не знаю, что сломалось?</summary><p>Да. Опишите симптомы: шум, вибрацию, проблемы с запуском или предупреждение на панели. Точный диагноз для записи не нужен.</p></details>
+          <details><summary>Что подготовить перед обращением?</summary><p>Марку, модель, год выпуска и, по возможности, двигатель. Также полезно рассказать, когда появилась проблема и при каких условиях она проявляется.</p></details>
+          <details><summary>Можно ли узнать стоимость заранее?</summary><p>Ориентир по отдельной услуге можно уточнить по данным автомобиля. Точный объём и стоимость зависят от результатов проверки и согласуются до начала работ.</p></details>
+          <details><summary>Что делать, если проблема связана с тормозами или рулём?</summary><p>Не откладывайте проверку. При явном ухудшении управляемости или торможения не продолжайте движение — сначала позаботьтесь о безопасной остановке и доставке автомобиля в сервис.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section appointment-section" id="appointment">
+      <div class="container appointment-layout">
+        <div class="appointment-intro">
+          <span class="section-kicker">Запись на обслуживание</span>
+          <h2>Расскажите, что случилось с автомобилем</h2>
+          <p>Оставьте контакт и пару деталей о машине. Заявка появится в панели управления, администратор сможет связаться с вами.</p>
+          <div class="appointment-note"><b>Подсказка</b><span>Необязательно заполнять всё сразу. Главное — имя, телефон и краткое описание ситуации.</span></div>
+        </div>
+        <form class="lead-form lead-form-v2" id="lead-form">
+          <label class="form-field"><span>Ваше имя *</span><input class="field" name="name" placeholder="Как к вам обращаться" autocomplete="name" required></label>
+          <label class="form-field"><span>Телефон *</span><input class="field" name="phone" type="tel" placeholder="+7 ___ ___-__-__" autocomplete="tel" required></label>
+          <label class="form-field"><span>Автомобиль</span><input class="field" name="car" placeholder="Марка, модель, год"></label>
+          <label class="form-field"><span>Направление</span><select class="field" name="service"><option value="">Выберите услугу</option></select></label>
+          <label class="form-field full"><span>Когда удобно связаться</span><input class="field" name="datetime" placeholder="Например, сегодня после 17:00"></label>
+          <label class="form-field full"><span>Что происходит с машиной</span><textarea class="field" name="comment" placeholder="Например: появился стук спереди на небольших кочках"></textarea></label>
+          <button class="btn btn-primary full" type="submit">Отправить заявку <span aria-hidden="true">→</span></button>
+          <label class="form-note full"><input type="checkbox" name="consent" value="yes" required><span>Согласен(на) на обработку персональных данных для ответа на заявку. <a href="privacy.html">Политика конфиденциальности</a>.</span></label>
+          <div class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section contacts-section" id="home-contacts-section">
+      <div class="container">
+        <div class="section-head section-head-v2"><div><span class="section-kicker">Перед визитом</span><h2>Контакты и адрес</h2></div><a class="text-link" href="contacts.html">Все контакты <span>→</span></a></div>
+        <div class="contact-grid"><div class="contact-card"><div id="home-contacts" class="contact-list"></div></div><div id="home-map" class="map-frame"></div></div>
+      </div>
+    </section>
+
+    <section class="section is-hidden" id="home-gallery-section"><div class="container"><div class="section-head section-head-v2"><div><span class="section-kicker">Фото мастерской</span><h2>Наши работы</h2></div><a class="text-link" href="works.html">Все фотографии <span>→</span></a></div><div id="home-gallery" class="gallery-grid"></div></div></section>
+    <section class="section is-hidden" id="home-reviews-section"><div class="container"><div class="section-head section-head-v2"><div><span class="section-kicker">Отзывы</span><h2>Что говорят клиенты</h2></div><a class="text-link" href="works.html#reviews">Все отзывы <span>→</span></a></div><div id="home-reviews" class="review-grid"></div></div></section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>

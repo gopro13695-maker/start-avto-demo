@@ -1,0 +1,19 @@
+{
+  "name": "autoservice-lobnya-vercel",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Сайт автосервиса в Лобне: улучшенная структура услуг, фото и локальная запись для Vercel",
+  "scripts": {
+    "start": "node server.local.cjs",
+    "dev": "node server.local.cjs",
+    "build": "node scripts/verify-build.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "@vercel/blob": "^2.9.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
