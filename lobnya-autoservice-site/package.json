@@ -1,8 +1,0 @@
-{
-  "name": "lobnya-autoservice-site",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Адаптивный сайт автосервиса в Лобне с CMS-панелью и приёмом заявок",
-  "scripts": {"start": "node server.js"},
-  "engines": {"node": ">=18"}
-}
