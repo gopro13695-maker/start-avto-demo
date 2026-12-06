@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Перед отправкой в поисковые системы замените YOUR-DOMAIN.ru на реальный домен сайта. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-DOMAIN.ru/</loc></url>
+  <url><loc>https://YOUR-DOMAIN.ru/services.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.ru/prices.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.ru/works.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.ru/about.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.ru/contacts.html</loc></url>
+</urlset>
