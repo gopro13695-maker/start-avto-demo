@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex">
     <title>Старт Авто — Автосервис в Лобне</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
         * {
             margin: 0;
@@ -12,191 +14,313 @@
             box-sizing: border-box;
         }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-family: 'Inter', -apple-system, sans-serif;
             line-height: 1.6;
-            color: #333;
+            color: #1a1a2e;
+            background: #f8f9fa;
         }
         .container {
-            max-width: 600px;
+            max-width: 480px;
             margin: 0 auto;
-            padding: 20px;
+            background: white;
+        }
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 24px;
+            text-align: center;
+        }
+        .demo-badge {
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            padding: 6px 14px;
+            font-size: 12px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 20px;
+            font-weight: 600;
         }
         h1 {
-            font-size: 28px;
-            margin-bottom: 10px;
-            color: #222;
-        }
-        h2 {
-            font-size: 22px;
-            margin: 30px 0 15px 0;
-            color: #222;
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
         }
         .subtitle {
             font-size: 16px;
-            color: #666;
+            opacity: 0.9;
+            margin-bottom: 24px;
+        }
+        .hero-info {
+            background: rgba(255,255,255,0.15);
+            border-radius: 12px;
+            padding: 16px;
+            font-size: 14px;
+            text-align: left;
+        }
+        .hero-info div {
+            margin-bottom: 8px;
+        }
+        .hero-info div:last-child {
+            margin-bottom: 0;
+        }
+        .section {
+            padding: 32px 24px;
+        }
+        h2 {
+            font-size: 22px;
+            font-weight: 700;
             margin-bottom: 20px;
+            color: #1a1a2e;
         }
-        .demo-badge {
-            background: #ff6b35;
-            color: white;
-            padding: 5px 10px;
-            font-size: 12px;
-            border-radius: 3px;
-            display: inline-block;
-            margin-bottom: 20px;
+        .services {
+            display: grid;
+            gap: 12px;
         }
-        .service {
-            background: #f5f5f5;
-            padding: 15px;
-            margin-bottom: 10px;
-            border-radius: 5px;
-        }
-        .service-name {
-            font-weight: 600;
-            margin-bottom: 5px;
-        }
-        .service-price {
-            color: #ff6b35;
-            font-weight: 600;
-        }
-        .step {
+        .service-card {
+            background: white;
+            border: 1px solid #e9ecef;
+            border-radius: 12px;
+            padding: 18px;
             display: flex;
-            margin-bottom: 15px;
+            align-items: center;
+            gap: 14px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
         }
-        .step-number {
-            background: #ff6b35;
-            color: white;
-            width: 30px;
-            height: 30px;
-            border-radius: 50%;
+        .service-icon {
+            width: 44px;
+            height: 44px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 10px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-weight: 600;
-            margin-right: 15px;
+            font-size: 20px;
             flex-shrink: 0;
         }
-        .advantage {
-            margin-bottom: 10px;
-            padding-left: 20px;
-            position: relative;
+        .service-content {
+            flex: 1;
         }
-        .advantage:before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: #ff6b35;
-            font-weight: bold;
+        .service-name {
+            font-weight: 600;
+            font-size: 15px;
+            margin-bottom: 2px;
+        }
+        .service-price {
+            color: #667eea;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        .steps {
+            display: grid;
+            gap: 16px;
+        }
+        .step {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+        .step-number {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 16px;
+            flex-shrink: 0;
+        }
+        .step-text {
+            font-size: 15px;
+            color: #495057;
+        }
+        .advantages {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 20px;
+        }
+        .advantage {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+        .advantage:last-child {
+            margin-bottom: 0;
+        }
+        .advantage-icon {
+            color: #667eea;
+            font-size: 18px;
         }
         .contact-form {
-            background: #f9f9f9;
-            padding: 20px;
-            border-radius: 5px;
-            margin-top: 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 32px 24px;
+            color: white;
+        }
+        .contact-form h2 {
+            color: white;
+            margin-bottom: 20px;
         }
         input, textarea {
             width: 100%;
-            padding: 10px;
-            margin-bottom: 10px;
-            border: 1px solid #ddd;
-            border-radius: 5px;
+            padding: 14px;
+            margin-bottom: 12px;
+            border: none;
+            border-radius: 10px;
             font-size: 16px;
+            font-family: 'Inter', sans-serif;
+        }
+        input::placeholder, textarea::placeholder {
+            color: #adb5bd;
         }
         button {
-            background: #ff6b35;
-            color: white;
-            padding: 15px 30px;
+            background: white;
+            color: #667eea;
+            padding: 16px 32px;
             border: none;
-            border-radius: 5px;
+            border-radius: 10px;
             font-size: 16px;
+            font-weight: 700;
             cursor: pointer;
             width: 100%;
+            font-family: 'Inter', sans-serif;
         }
         button:hover {
-            background: #e55a2b;
+            background: #f8f9fa;
         }
         .footer {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #eee;
+            padding: 24px;
+            background: #1a1a2e;
+            color: #adb5bd;
             font-size: 14px;
-            color: #666;
         }
-        .contact-info {
-            margin-top: 15px;
+        .footer-title {
+            color: white;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .footer-info {
+            line-height: 1.8;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <div class="demo-badge">Демо-версия</div>
-        
-        <h1>Старт Авто</h1>
-        <p class="subtitle">Автосервис в Лобне — ремонт и обслуживание любых марок</p>
-        
-        <p><strong>Адрес:</strong> ул. Катюшки, 43Б, Лобня</p>
-        <p><strong>Телефон:</strong> +7 965 433-33-11</p>
-        <p><strong>Часы работы:</strong> Пн-сб 09:00–19:00, Вс 09:00–18:00</p>
-
-        <h2>Наши услуги</h2>
-        
-        <div class="service">
-            <div class="service-name">Компьютерная диагностика</div>
-            <div class="service-price">Цена по запросу</div>
-        </div>
-        
-        <div class="service">
-            <div class="service-name">Техническое обслуживание (ТО)</div>
-            <div class="service-price">Цена по запросу</div>
-        </div>
-        
-        <div class="service">
-            <div class="service-name">Ремонт двигателя и КПП</div>
-            <div class="service-price">Цена по запросу</div>
-        </div>
-        
-        <div class="service">
-            <div class="service-name">Ремонт ходовой и тормозной системы</div>
-            <div class="service-price">Цена по запросу</div>
-        </div>
-        
-        <div class="service">
-            <div class="service-name">Кузовной ремонт и покраска</div>
-            <div class="service-price">Цена по запросу</div>
-        </div>
-        
-        <div class="service">
-            <div class="service-name">Шиномонтаж и сход-развал</div>
-            <div class="service-price">Цена по запросу</div>
+        <div class="hero">
+            <div class="demo-badge">Демо-версия</div>
+            <h1>Старт Авто</h1>
+            <p class="subtitle">Автосервис в Лобне — ремонт и обслуживание любых марок</p>
+            
+            <div class="hero-info">
+                <div>📍 ул. Катюшки, 43Б, Лобня</div>
+                <div>📞 +7 965 433-33-11</div>
+                <div>🕐 Пн-сб 09:00–19:00, Вс 09:00–18:00</div>
+            </div>
         </div>
 
-        <h2>Как мы работаем</h2>
-        
-        <div class="step">
-            <div class="step-number">1</div>
-            <div>Вы звоните или оставляете заявку — мы записываем на удобное время</div>
-        </div>
-        
-        <div class="step">
-            <div class="step-number">2</div>
-            <div>Проводим диагностику, озвучиваем точную стоимость и сроки</div>
-        </div>
-        
-        <div class="step">
-            <div class="step-number">3</div>
-            <div>Выполняем работу, вы забираете машину в срок</div>
+        <div class="section">
+            <h2>Наши услуги</h2>
+            <div class="services">
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <div class="service-content">
+                        <div class="service-name">Компьютерная диагностика</div>
+                        <div class="service-price">Цена по запросу</div>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <div class="service-content">
+                        <div class="service-name">Техническое обслуживание (ТО)</div>
+                        <div class="service-price">Цена по запросу</div>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <div class="service-content">
+                        <div class="service-name">Ремонт двигателя и КПП</div>
+                        <div class="service-price">Цена по запросу</div>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🛞</div>
+                    <div class="service-content">
+                        <div class="service-name">Ходовая и тормозная система</div>
+                        <div class="service-price">Цена по запросу</div>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <div class="service-content">
+                        <div class="service-name">Кузовной ремонт и покраска</div>
+                        <div class="service-price">Цена по запросу</div>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <div class="service-content">
+                        <div class="service-name">Шиномонтаж и сход-развал</div>
+                        <div class="service-price">Цена по запросу</div>
+                    </div>
+                </div>
+            </div>
         </div>
 
-        <h2>Почему выбирают нас</h2>
-        
-        <div class="advantage">Работаем с любыми марками автомобилей</div>
-        <div class="advantage">Опытные мастера с многолетним стажем</div>
-        <div class="advantage">Комната ожидания с кофе</div>
-        <div class="advantage">Прозрачные цены, без скрытых платежей</div>
-        <div class="advantage">Можно присутствовать при ремонте</div>
+        <div class="section">
+            <h2>Как мы работаем</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-text">Вы звоните или оставляете заявку — записываем на удобное время</div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-text">Проводим диагностику, озвучиваем точную стоимость и сроки</div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-text">Выполняем работу, вы забираете машину в срок</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Почему выбирают нас</h2>
+            <div class="advantages">
+                <div class="advantage">
+                    <span class="advantage-icon">✓</span>
+                    <span>Работаем с любыми марками автомобилей</span>
+                </div>
+                <div class="advantage">
+                    <span class="advantage-icon">✓</span>
+                    <span>Опытные мастера с многолетним стажем</span>
+                </div>
+                <div class="advantage">
+                    <span class="advantage-icon">✓</span>
+                    <span>Комната ожидания с кофе</span>
+                </div>
+                <div class="advantage">
+                    <span class="advantage-icon">✓</span>
+                    <span>Прозрачные цены, без скрытых платежей</span>
+                </div>
+                <div class="advantage">
+                    <span class="advantage-icon">✓</span>
+                    <span>Можно присутствовать при ремонте</span>
+                </div>
+            </div>
+        </div>
 
         <div class="contact-form">
-            <h2 style="margin-top: 0;">Оставить заявку</h2>
+            <h2>Оставить заявку</h2>
             <form id="orderForm">
                 <input type="text" name="name" placeholder="Ваше имя" required>
                 <input type="tel" name="phone" placeholder="Телефон" required>
@@ -206,13 +330,11 @@
         </div>
 
         <div class="footer">
-            <p><strong>Демо-версия сайта</strong></p>
-            <p>Это пример сайта, который я могу сделать для вашего бизнеса. Если интересует — напишите мне.</p>
-            <div class="contact-info">
-                <p><strong>Контакты:</strong></p>
-                <p>Адрес: ул. Катюшки, 43Б, Лобня</p>
-                <p>Телефон: +7 965 433-33-11</p>
-                <p>Часы работы: Пн-сб 09:00–19:00, Вс 09:00–18:00</p>
+            <div class="footer-title">Демо-версия сайта</div>
+            <div class="footer-info">
+                Это пример сайта, который я могу сделать для вашего бизнеса.<br>
+                Если интересует — напишите мне.<br><br>
+                Старт Авто — ул. Катюшки, 43Б, Лобня
             </div>
         </div>
     </div>
